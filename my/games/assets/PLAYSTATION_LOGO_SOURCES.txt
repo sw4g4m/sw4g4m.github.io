@@ -1,0 +1,6 @@
+PlayStation brand marks: Sony Interactive Entertainment.
+SVG paths from Simple Icons:
+https://github.com/simple-icons/simple-icons/blob/develop/icons/playstation.svg
+https://github.com/simple-icons/simple-icons/blob/develop/icons/playstation4.svg
+https://github.com/simple-icons/simple-icons/blob/develop/icons/playstation5.svg
+Combined as a white lockup for dark background.
